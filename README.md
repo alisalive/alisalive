@@ -63,9 +63,9 @@ next up: CWEE, CPTS.
 pentest chains.
 
 <!-- BLOG-POST-LIST:START -->
-- [Unauthenticated Disclosure of A/B Test Data in Convert Pro — How Two Forgotten AJAX Endpoints…](https://infosecwriteups.com/unauthenticated-disclosure-of-a-b-test-data-in-convert-pro-how-two-forgotten-ajax-endpoints-dbefc9c3e440?source=rss-20557ba7487d------2)
-- [How an Unpatched N-Day Let Any Anonymous Visitor Rewrite WooCommerce Prices in ND Booking](https://infosecwriteups.com/how-an-unpatched-n-day-let-any-anonymous-visitor-rewrite-woocommerce-prices-in-nd-booking-65c69c9a32ef?source=rss-20557ba7487d------2)
-- [How I Found a Cross-Student IDOR in Academy LMS That Leaked Correct Quiz Answers](https://infosecwriteups.com/how-i-found-a-cross-student-idor-in-academy-lms-that-leaked-correct-quiz-answers-c68bfe06f3a0?source=rss-20557ba7487d------2)
+- [Convert Pro let anyone read every A/B test. One GET was enough.](https://infosecwriteups.com/unauthenticated-disclosure-of-a-b-test-data-in-convert-pro-how-two-forgotten-ajax-endpoints-dbefc9c3e440?source=rss-20557ba7487d------2)
+- [ND Booking said the price bug was fixed in 3.8. It still works in 7.0.1.](https://infosecwriteups.com/how-an-unpatched-n-day-let-any-anonymous-visitor-rewrite-woocommerce-prices-in-nd-booking-65c69c9a32ef?source=rss-20557ba7487d------2)
+- [Academy LMS gave any student the quiz answer key. One user_id was all it took.](https://infosecwriteups.com/how-i-found-a-cross-student-idor-in-academy-lms-that-leaked-correct-quiz-answers-c68bfe06f3a0?source=rss-20557ba7487d------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## credit
