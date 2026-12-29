@@ -6,13 +6,13 @@
 
 offensive security, baku.
 
-I break web apps, Active Directory and WordPress plugins. read the source, find the missing check,
+I break web apps, source codes and WordPress plugins. read the source, find the missing check,
 prove it in a throwaway box, report it. 30+ WordPress plugin CVEs so far.
 
 no bootcamp, no degree. started in 2025 with a laptop and too much curiosity: built the tools
 first, collected the certs after. if it has a permission check, I want to see if it holds.
 
-off the clock: bug bounty, CTFs, writing.
+off the clock: bug bounty, CTFs, writing, reverse engineering.
 
 ## tools
 
