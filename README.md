@@ -44,6 +44,7 @@ exposure. vendor-fixed, except the newest one.
 - CVE-2026-79615 - Quiz and Survey Master: read other authors' questions and answer keys (IDOR)
 - CVE-2026-85348 - GDPR Data Request Form: CSRF on the DPO email
 - CVE-2026-132053 - WooCommerce Multivendor Marketplace REST API: vendor+ product disclosure and takeover
+- for more: **https://alisalive.vercel.app/cve**
 
 ## certs
 
