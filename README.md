@@ -64,9 +64,9 @@ next up: CWEE, CPTS.
 pentest chains.
 
 <!-- BLOG-POST-LIST:START -->
+- [NSPIRES &lpar;NASA&rpar; - Account Takeover via client-trusted userId in password recovery](https://infosecwriteups.com/nspires-nasa-account-takeover-via-client-trusted-userid-in-password-recovery-50f9340e42d0?source=rss-20557ba7487d------2)
 - [Convert Pro let anyone read every A/B test. One GET was enough.](https://infosecwriteups.com/unauthenticated-disclosure-of-a-b-test-data-in-convert-pro-how-two-forgotten-ajax-endpoints-dbefc9c3e440?source=rss-20557ba7487d------2)
 - [ND Booking said the price bug was fixed in 3.8. It still works in 7.0.1.](https://infosecwriteups.com/how-an-unpatched-n-day-let-any-anonymous-visitor-rewrite-woocommerce-prices-in-nd-booking-65c69c9a32ef?source=rss-20557ba7487d------2)
-- [Academy LMS gave any student the quiz answer key. One user_id was all it took.](https://infosecwriteups.com/how-i-found-a-cross-student-idor-in-academy-lms-that-leaked-correct-quiz-answers-c68bfe06f3a0?source=rss-20557ba7487d------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## credit
